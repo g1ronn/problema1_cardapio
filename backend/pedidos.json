@@ -1,0 +1,178 @@
+[
+  {
+    "nomeCliente": "Gustavo",
+    "observacoes": "",
+    "itens": [
+      {
+        "id": 1,
+        "nome": "X-Burguer",
+        "categoria": "lanches",
+        "preco": 20,
+        "qtd": 1
+      },
+      {
+        "id": 10,
+        "nome": "Guarana",
+        "categoria": "bebidas",
+        "preco": 6,
+        "qtd": 1
+      }
+    ],
+    "total": 26
+  },
+  {
+    "nomeCliente": "Gustavo",
+    "observacoes": "",
+    "itens": [
+      {
+        "id": 4,
+        "nome": "X-Salada",
+        "categoria": "lanches",
+        "preco": 19,
+        "qtd": 1
+      },
+      {
+        "id": 5,
+        "nome": "X-Egg Salada",
+        "categoria": "lanches",
+        "preco": 23,
+        "qtd": 1
+      },
+      {
+        "id": 6,
+        "nome": "X-Egg Bacon",
+        "categoria": "lanches",
+        "preco": 24,
+        "qtd": 1
+      }
+    ],
+    "total": 66
+  },
+  {
+    "nomeCliente": "Gustavo",
+    "observacoes": "",
+    "itens": [
+      {
+        "id": 1,
+        "nome": "X-Burguer",
+        "categoria": "lanches",
+        "preco": 20,
+        "qtd": 1
+      },
+      {
+        "id": 9,
+        "nome": "Coca-Cola",
+        "categoria": "bebidas",
+        "preco": 6,
+        "qtd": 1
+      }
+    ],
+    "total": 26
+  },
+  {
+    "nomeCliente": "Gustavo",
+    "observacoes": "",
+    "itens": [
+      {
+        "id": 1,
+        "nome": "X-Burguer",
+        "categoria": "lanches",
+        "preco": 20,
+        "qtd": 1
+      },
+      {
+        "id": 3,
+        "nome": "X-Egg",
+        "categoria": "lanches",
+        "preco": 21,
+        "qtd": 1
+      }
+    ],
+    "total": 41,
+    "data": "2025-09-24T12:29:54.668Z",
+    "id": null
+  },
+  {
+    "nomeCliente": "Gustavo",
+    "observacoes": "",
+    "itens": [
+      {
+        "id": 1,
+        "nome": "X-Burguer",
+        "categoria": "lanches",
+        "preco": 20,
+        "qtd": 1
+      },
+      {
+        "id": 2,
+        "nome": "X-Bacon",
+        "categoria": "lanches",
+        "preco": 22,
+        "qtd": 1
+      }
+    ],
+    "total": 42,
+    "data": "2025-09-24T12:36:00.006Z",
+    "id": 1
+  },
+  {
+    "nomeCliente": "Gustavo",
+    "observacoes": "",
+    "itens": [
+      {
+        "id": 1,
+        "nome": "X-Burguer",
+        "categoria": "lanches",
+        "preco": 20,
+        "qtd": 1
+      },
+      {
+        "id": 2,
+        "nome": "X-Bacon",
+        "categoria": "lanches",
+        "preco": 22,
+        "qtd": 1
+      }
+    ],
+    "total": 42,
+    "data": "2025-09-24T12:43:54.539Z",
+    "id": 2
+  },
+  {
+    "nomeCliente": "Gustavo",
+    "observacoes": "",
+    "itens": [
+      {
+        "id": 1,
+        "nome": "X-Burguer",
+        "categoria": "lanches",
+        "preco": 20,
+        "qtd": 1
+      },
+      {
+        "id": 4,
+        "nome": "X-Salada",
+        "categoria": "lanches",
+        "preco": 19,
+        "qtd": 1
+      },
+      {
+        "id": 9,
+        "nome": "Coca-Cola",
+        "categoria": "bebidas",
+        "preco": 6,
+        "qtd": 1
+      },
+      {
+        "id": 11,
+        "nome": "Coca-Cola Zero",
+        "categoria": "bebidas",
+        "preco": 7,
+        "qtd": 1
+      }
+    ],
+    "total": 52,
+    "data": "2025-09-24T12:55:08.709Z",
+    "id": 3
+  }
+]

@@ -1,0 +1,103 @@
+[
+    {
+        "id" : 1,
+        "nome" : "X-Burguer",
+        "categoria" : "lanches",
+        "preco" : 20.00
+    },
+
+    {
+        "id" : 2,
+        "nome" : "X-Bacon",
+        "categoria" : "lanches",
+        "preco" : 22.00
+    },
+
+    {
+        "id" : 3,
+        "nome" : "X-Egg",
+        "categoria" : "lanches",
+        "preco" : 21.00
+    },
+
+    {
+        "id" : 4,
+        "nome" : "X-Salada",
+        "categoria" : "lanches",
+        "preco" : 19.00
+    },
+
+    {
+        "id" : 5,
+        "nome" : "X-Egg Salada",
+        "categoria" : "lanches",
+        "preco" : 23.00
+    },
+
+    {
+        "id" : 6,
+        "nome" : "X-Egg Bacon",
+        "categoria" : "lanches",
+        "preco" : 24.00
+    },
+
+    {
+        "id" : 7,
+        "nome" : "X-Tudo",
+        "categoria" : "lanches",
+        "preco" : 29.00
+    },
+
+    {
+        "id" : 8,
+        "nome" : "X-Egg Bacon Salada",
+        "categoria" : "lanches",
+        "preco" : 26.00
+    },
+
+    {
+        "id" : 9,
+        "nome" : "Coca-Cola",
+        "categoria" : "bebidas",
+        "preco" : 6.00
+    },
+
+    {
+        "id" : 10,
+        "nome" : "Guarana",
+        "categoria" : "bebidas",
+        "preco" : 6.00
+    },
+
+    {
+        "id" : 11,
+        "nome" : "Coca-Cola Zero",
+        "categoria" : "bebidas",
+        "preco" : 7.00
+    },
+
+    {
+        "id" : 12,
+        "nome" : "Fanta Uva",
+        "categoria" : "bebidas",
+        "preco" : 6.00
+    },
+
+    {
+        "id" : 13,
+        "nome" : "Fanta Laranja",
+        "categoria" : "bebidas",
+        "preco" : 6.00
+    },
+
+    {
+        "id" : 14,
+        "nome" : "Cerveja",
+        "categoria" : "bebidas",
+        "preco" : 8.00
+    }
+
+
+
+    
+]

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardápio Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Cardápio da Lanchonete</h1>
+
+    <input type="text" id="busca" placeholder="Buscar item pelo nome..." />
+
+    <section id="cardapio"></section>
+
+    <h2>Carrinho</h2>
+    <ul id="carrinho"></ul>
+    <p id="total">Total: R$ 0,00</p>
+
+    <h3>Finalizar Pedido</h3>
+    <form id="formPedido">
+      <input type="text" id="nomeCliente" placeholder="Seu nome" required />
+      <textarea id="observacoes" placeholder="Alguma observação?"></textarea>
+      <button type="submit">Enviar Pedido</button>
+    </form>
+
+    <p id="mensagem"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
